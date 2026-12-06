@@ -1,1 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>page 1 - css positioning</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page1-bg">
 
+  <nav>
+    <a href="index.html">home</a>
+    <a href="page1.html">page 1</a>
+    <a href="page2.html">page 2</a>
+  </nav>
+
+  <div class="container">
+    <section class="card">
+      <h1>page 1: box model & inline vs. block</h1>
+      <div class="box-model-demo">
+        <strong>box model:</strong> 24px padding + 6px solid border + 20px margin.
+      </div>
+      <div class="block-example">block element (full width, new line)</div>
+      <p>here is an <span class="inline-example">inline element</span> sitting inside a paragraph.</p>
+    </section>
+
+    <section class="card">
+      <h2>positioned image cards (absolute overlays)</h2>
+      <div class="positioned-grid">
+        <div class="photo-card">
+          <img src="https://picsum.photos" alt="river canyon">
+          <span class="photo-tag">top-right</span>
+          <div class="photo-caption">bottom overlay: scenic river canyon</div>
+        </div>
+        <div class="photo-card">
+          <img src="https://picsum.photos" alt="modern architecture">
+          <span class="photo-tag">absolute</span>
+          <div class="photo-caption">bottom overlay: modern architecture</div>
+        </div>
+        <div class="photo-card">
+          <img src="https://picsum.photos" alt="castle tower">
+          <span class="photo-tag">pinned</span>
+          <div class="photo-caption">bottom overlay: stone architecture</div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+</body>
+</html>
